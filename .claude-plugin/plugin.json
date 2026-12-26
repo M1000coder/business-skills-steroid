@@ -1,0 +1,11 @@
+{
+  "name": "business-skills-steroid",
+  "version": "1.0.0",
+  "description": "Decide with numbers, not vibes: ten skills for pricing, runway, sales, hiring and investor updates.",
+  "author": {
+    "name": "M1000coder"
+  },
+  "skills": "./skills/",
+  "agents": "./.claude/agents/",
+  "commands": "./.claude/commands/"
+}
